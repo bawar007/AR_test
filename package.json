@@ -1,0 +1,24 @@
+{
+  "name": "ar-luma-demo",
+  "version": "1.0.0",
+  "description": "Demo AR z automatycznym generowaniem modeli 3D przez Luma AI",
+  "main": "backend/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "author": "Twoje Imię",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "three": "^0.158.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}

@@ -1,0 +1,10 @@
+// Dodaj do backendu Express obsługę CORS
+import cors from "cors";
+
+// ...existing code...
+
+const app = express();
+app.use(cors());
+app.use(express.json());
+
+// ...existing code...

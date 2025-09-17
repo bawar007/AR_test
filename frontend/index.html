@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Demo AR (Luma)</title>
+    <script
+      type="module"
+      src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"
+    ></script>
+    <script src="./ar-widget.js"></script>
+  </head>
+  <body>
+    <h1>Produkt: Rower</h1>
+    <button
+      onclick="showAR('ROWER123', [
+      'https://rowerszosowy.pl/userdata/public/gfx/35265/C-SPORT-DAMA.jpg',
+      'https://sprint-rowery.pl/media/catalog/product/cache/9ac55b2ef8d6e9e753016f9939bfdaee/r/o/rower-gorski-trek-marlin-6-gen-3-1x10-szary-1_1.webp',
+  ])"
+    >
+      Zobacz w AR
+    </button>
+    <div id="ar-container"></div>
+  </body>
+</html>

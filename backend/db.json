@@ -1,0 +1,15 @@
+{
+  "ROWER123": {
+    "productId": "ROWER123",
+    "name": "Rower górski",
+    "dimensions": {
+      "width": 60,
+      "height": 110,
+      "length": 180
+    },
+    "glbUrl": null,
+    "usdzUrl": null,
+    "scaleApplied": false,
+    "scaleFactor": null
+  }
+}
